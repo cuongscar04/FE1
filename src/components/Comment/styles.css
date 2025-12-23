@@ -1,0 +1,14 @@
+.comment-form {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.comment-textfield {
+  width: 100%;
+}
+
+.comment-button {
+  margin-left: 8px;
+}
