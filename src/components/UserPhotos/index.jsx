@@ -68,7 +68,7 @@ function UserPhotos({ photoRefreshKey }) {
         <Card key={photo._id} sx={{ mb: 4 }}>
           <CardMedia
             component="img"
-            image={`http://localhost:8081/images/${photo.file_name}`}
+            image={`https://khhvf6-8081.csb.app/images/${photo.file_name}`}
             alt={`Ảnh của ${userId}`}
             sx={{ maxHeight: 400, objectFit: "contain", background: "#f0f0f0" }}
           />
